@@ -38,7 +38,7 @@
  *
  * May be a commit id, tag, or id.
  */
-#define OFC_SHARE_TAG "v6.0.1"
+#define OFC_SHARE_TAG "v6.0.2"
 
 /** \} */
 
